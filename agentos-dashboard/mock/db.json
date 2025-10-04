@@ -1,0 +1,154 @@
+{
+  "systemStatus": { 
+    "percent": 100, 
+    "message": "All systems operational" 
+  },
+  "agents": {
+    "running": 5,
+    "total": 7,
+    "list": [
+      { "id": 1, "name": "Invoice Agent", "status": "running" },
+      { "id": 2, "name": "Stock Agent", "status": "running" },
+      { "id": 3, "name": "Payment Agent", "status": "running" },
+      { "id": 4, "name": "Sync Agent", "status": "running" },
+      { "id": 5, "name": "Analytics Agent", "status": "running" }
+    ]
+  },
+  "erp": { 
+    "connected": true, 
+    "name": "SAP ECC 6.0", 
+    "integration": "OData Services" 
+  },
+  "activityLog": [
+    {
+      "id": 1,
+      "agent": "Inventory Agent",
+      "action": "Restocked HeatCompressor - 20 units added",
+      "timestamp": "2025-01-28T10:30:00Z",
+      "type": "success"
+    },
+    {
+      "id": 2,
+      "agent": "Finance Agent",
+      "action": "Approved purchase order #PO-2847 - ₹12,500",
+      "timestamp": "2025-01-28T09:15:00Z",
+      "type": "success"
+    },
+    {
+      "id": 3,
+      "agent": "Planner Agent",
+      "action": "Generated restock plan for next week",
+      "timestamp": "2025-01-28T08:45:00Z",
+      "type": "info"
+    },
+    {
+      "id": 4,
+      "agent": "System",
+      "action": "Daily data sync completed successfully",
+      "timestamp": "2025-01-28T07:00:00Z",
+      "type": "success"
+    },
+    {
+      "id": 5,
+      "agent": "Logistics Agent",
+      "action": "Scheduled delivery for NodeGen components",
+      "timestamp": "2025-01-28T06:30:00Z",
+      "type": "info"
+    }
+  ],
+  "analytics": {
+    "uptime": 95.1,
+    "avgResponseTime": 2.5,
+    "processedToday": 1248,
+    "errors": 0,
+    "performance": [
+      { "month": "Jan", "performance": 85 },
+      { "month": "Feb", "performance": 92 },
+      { "month": "Mar", "performance": 88 },
+      { "month": "Apr", "performance": 95 },
+      { "month": "May", "performance": 90 },
+      { "month": "Jun", "performance": 96 }
+    ]
+  },
+  "configuration": {
+    "erpSystem": "SAP",
+    "apiEndpoint": "https://erp.company.com/api",
+    "autoRestockThreshold": 10,
+    "autoApprovalLimit": 5000,
+    "syncInterval": 30,
+    "notifications": true
+  },
+  "aiAgents": [
+    {
+      "id": 1,
+      "name": "Inventory Agent",
+      "description": "Manages stock levels and predictions",
+      "status": "Active",
+      "lastActive": "2025-01-28T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Finance Agent",
+      "description": "Handles approvals and budgeting",
+      "status": "Active",
+      "lastActive": "2025-01-28T09:15:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Planner Agent",
+      "description": "Optimizes restocking and logistics",
+      "status": "Active",
+      "lastActive": "2025-01-28T08:45:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Logistics Agent",
+      "description": "Coordinates shipments and deliveries",
+      "status": "Inactive",
+      "lastActive": "2025-01-27T16:20:00Z"
+    }
+  ],
+  "integrationStatus": {
+    "overallProgress": 65,
+    "stages": [
+      {
+        "id": 1,
+        "name": "Prototype Ready",
+        "description": "Python agent layer built and ready",
+        "completion": 100,
+        "status": "completed",
+        "details": "Core AI agent framework implemented with basic functionality"
+      },
+      {
+        "id": 2,
+        "name": "ERP Access",
+        "description": "Establishing secure connection",
+        "completion": 65,
+        "status": "in-progress",
+        "details": "OData services configured, authentication in progress"
+      },
+      {
+        "id": 3,
+        "name": "Agent Integration",
+        "description": "Connecting AI agents to live data",
+        "completion": 30,
+        "status": "in-progress",
+        "details": "Data mapping completed, initial sync tests underway"
+      },
+      {
+        "id": 4,
+        "name": "Production Deployment",
+        "description": "Full system integration and testing",
+        "completion": 0,
+        "status": "pending",
+        "details": "Awaiting completion of previous stages"
+      }
+    ],
+    "connectionTest": {
+      "status": "connected",
+      "lastTest": "2025-01-28T14:30:00Z",
+      "responseTime": "1.2s",
+      "successRate": 98.7
+    }
+  }
+}
